@@ -118,5 +118,6 @@ echo "=== Done! Restart LM Studio to apply changes ==="
 
 ### 📎 Reference
 - [YouTube: MLX Prompt Processing Too Slow → Fix](https://www.youtube.com/watch?v=AuYfT3fnlCo)
-
+- https://github.com/lmstudio-ai/lmstudio-js/issues/507
+- https://github.com/lmstudio-ai/lmstudio-js/issues/506
 ---
